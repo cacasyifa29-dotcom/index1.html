@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata Pribadi - Salsabila Bhany Rasyifa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffe6f0; /* pink pastel */
+      margin: 0;
+      padding: 0;
+      line-height: 1.7;
+    }
+    header {
+      background-color: #ff80b3;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      text-align: center;
+      margin-top: 15px;
+    }
+    nav a {
+      margin: 0 15px;
+      color: #ff4d94;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    table {
+      width: 80%;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ffb6c1;
+      padding: 12px;
+      text-align: left;
+    }
+    th {
+      background-color: #ffccdd;
+    }
+    .section {
+      width: 80%;
+      margin: 30px auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .section h2 {
+      color: #ff4d94;
+    }
+    a {
+      color: #0066cc; /* biru untuk link */
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    /* ===== CSS Galeri ===== */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr); /* 4 kolom pas */
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 150px;       /* biar ukurannya pas, ga kegedean */
+      object-fit: cover;   /* biar foto tetep proporsional */
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Biodata Pribadi</h1>
+</header> 
+
+<!-- Navigasi -->
+<nav>
+  <a href="#profil">Profil</a>
+  <a href="#asal">Asal Daerah</a>
+  <a href="#pendidikan">Pendidikan</a>
+  <a href="#karir">Karir</a>
+  <a href="#galeri">Galeri</a>
+</nav>
+
+<!-- Tabel Biodata -->
+<table>
+  <tr><th>Nama</th><td>Salsabila Bhany Rasyifa</td></tr>
+  <tr><th>Tanggal Lahir</th><td>18 Agustus 2006</td></tr>
+  <tr><th>Asal Daerah</th><td>Semarang, Jawa Tengah</td></tr>
+  <tr><th>Email</th><td><a href="mailto:salsabhany18@gmail.com">salsabhany18@gmail.com</a></td></tr>
+</table>
+
+<!-- Profil -->
+<div id="profil" class="section">
+  <h2>Profil</h2>
+  <p>
+    Halo! Nama saya <strong>Salsabila Bhany Rasyifa</strong>, biasa dipanggil Salsa. 
+    Saya adalah seorang siswi/mahasiswa yang penuh semangat dan memiliki rasa ingin tahu yang tinggi terhadap berbagai hal baru. 
+    Dalam keseharian, saya senang menghabiskan waktu untuk belajar, berdiskusi, dan menjalin relasi yang positif dengan orang-orang di sekitar. 
+    Saya percaya bahwa pengalaman yang beragam adalah modal penting untuk mengembangkan diri.
+  </p>
+  <p>
+    Saya juga senang mengisi waktu luang dengan kegiatan kreatif, membaca, atau sekadar berbagi cerita bersama teman-teman dekat. 
+    Bagi saya, setiap pertemuan adalah kesempatan berharga untuk mendapatkan wawasan baru dan memperluas pandangan hidup.
+  </p>
+</div>
+
+<!-- Asal Daerah -->
+<div id="asal" class="section">
+  <h2>Asal Daerah</h2>
+  <p>
+    Saya lahir dan besar di <strong>Kota Semarang</strong>, kota yang sarat sejarah dan budaya. 
+    Semarang adalah rumah bagi berbagai suku, tradisi, dan cita rasa yang membentuk karakter unik kota ini. 
+    Dari Lawang Sewu hingga kawasan Kota Lama, Semarang menyimpan kisah panjang yang tak lekang oleh waktu dan tetap memikat hati masyarakatnya.
+  </p>
+  <p>
+    Salah satu acara yang paling saya banggakan adalah <strong>Semarang Night Carnival</strong>, sebuah festival spektakuler yang memadukan seni, budaya, dan kreativitas. 
+    Jalanan kota disulap menjadi panggung raksasa penuh warna, di mana parade kostum yang luar biasa indah berbaris diiringi musik tradisional dan modern. 
+    Festival ini menjadi bukti bahwa Semarang adalah kota yang kreatif dan penuh semangat dalam melestarikan budaya Nusantara sekaligus mengemasnya secara modern sehingga generasi muda dapat menikmatinya.
+  </p>
+</div>
+
+<!-- Pendidikan -->
+<div id="pendidikan" class="section">
+  <h2>Pendidikan</h2>
+  <p>
+    Perjalanan pendidikan saya dimulai dari sekolah dasar di Semarang yang membentuk dasar akademik dan karakter. 
+    Berikut daftar sekolah saya:
+  </p>
+  <table>
+    <tr>
+      <th>Tingkat</th>
+      <th>Nama Sekolah</th>
+      <th>Website</th>
+    </tr>
+    <tr>
+      <td>SD</td>
+      <td>SD Negeri Candi 01 Semarang</td>
+      <td><a href="https://sdncandi01.dikdas.semarangkota.go.id/" target="_blank">sdncandi01.dikdas.semarangkota.go.id</a></td>
+    </tr>
+    <tr>
+      <td>SMP</td>
+      <td>SMP Islam Sultan Agung 1 Semarang</td>
+      <td><a href="https://smp1.sula.sch.id" target="_blank">smp1.sula.sch.id</a></td>
+    </tr>
+    <tr>
+      <td>SMA</td>
+      <td>SMA Islam Sultan Agung 1 Semarang</td>
+      <td><a href="https://smaislamsultanagung1smg.sch.id" target="_blank">smaislamsultanagung1smg.sch.id</a></td>
+    </tr>
+  </table>
+  <p>
+    Di SDN Candi 01 saya belajar dasar-dasar akademik dan membentuk banyak kenangan masa kecil. 
+    Masa SMP bagi saya adalah masa penuh pengalaman baru, mulai dari mengikuti organisasi hingga menemukan hobi-hobi baru. 
+    Di SMA Islam Sultan Agung 1 Semarang inilah saya semakin menemukan arah minat saya, terutama dalam bidang teknologi dan organisasi. 
+    Banyak pengalaman berharga yang saya dapatkan, termasuk membangun persahabatan yang erat dengan teman-teman sebaya.
+  </p>
+</div>
+
+<!-- Karir -->
+<div id="karir" class="section">
+  <h2>Karir dan Cita-cita</h2>
+  <p>
+    Saat ini saya menempuh pendidikan di jurusan Sistem Informasi. 
+    Saya memilih jurusan ini karena memiliki minat besar di bidang teknologi dan ingin berkontribusi di era digital yang terus berkembang. 
+    Selama kuliah saya juga aktif mengikuti organisasi mahasiswa, salah satunya BEM Fakultas. 
+    Di organisasi ini saya dipercaya menjadi sekretaris divisi Ekonomi Kreatif, sebuah pengalaman yang sangat berharga karena mengajarkan manajemen waktu, komunikasi tim, serta kemampuan menyusun program kerja yang bermanfaat bagi mahasiswa lainnya.
+  </p>
+  <p>
+    Harapan saya adalah bisa menjadi seorang <em>web developer</em> yang tidak hanya mahir secara teknis, 
+    tetapi juga mampu menciptakan karya yang bermanfaat bagi banyak orang. 
+    Selain itu, saya juga bercita-cita untuk membangun usaha digital sendiri di masa depan. 
+    Saya percaya dengan kerja keras, semangat belajar, dan jaringan yang baik, semua impian itu bisa saya wujudkan.
+  </p>
+</div>
+
+<!-- Galeri -->
+<div id="galeri" class="section">
+  <h2>Galeri</h2>
+  <p>Bagian ini adalah ruang untuk menyimpan foto-foto kenangan saya.</p>
+
+  <!-- Foto-foto -->
+  <div class="gallery">
+    <img src="foto1.jpg" alt="Foto 1">
+    <img src="foto2.jpg" alt="Foto 2">
+    <img src="foto3.jpg" alt="Foto 3">
+    <img src="foto4.jpg" alt="Foto 4">
+  </div>
+</div>
+<!-- Form Kosongan di bawah Galeri -->
+<div class="section" style="margin-top: 20px;">
+  <h2>Isi Data Anda</h2>
+  <form>
+    <label for="nama">Nama Anda</label><br>
+    <input type="text" id="nama" name="nama" placeholder="Nama Anda" 
+           style="width:100%;padding:10px;margin-top:5px;
+                  border:1px solid #ffb6c1;border-radius:5px;"><br><br>
+
+    <label for="email">Email Anda</label><br>
+    <input type="email" id="email" name="email" placeholder="Email Anda" 
+           style="width:100%;padding:10px;margin-top:5px;
+                  border:1px solid #ffb6c1;border-radius:5px;"><br><br>
+
+    <label for="asal">Asal Daerah</label><br>
+    <input type="text" id="asal" name="asal" placeholder="Asal Daerah" 
+           style="width:100%;padding:10px;margin-top:5px;
+                  border:1px solid #ffb6c1;border-radius:5px;"><br><br>
+
+    <button type="submit" 
+            style="background-color:#ff80b3;color:white;padding:10px 20px;
+                   border:none;border-radius:5px;cursor:pointer;">
+      Kirim
+    </button>
+  </form>
+</div>
+
+
+</body>
+</html>
+
